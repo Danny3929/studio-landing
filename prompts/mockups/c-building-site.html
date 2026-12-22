@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Look C: Building site</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--concrete:#E3E2DE;--slab:#CFCDC7;--steel:#1E3247;--mid:#4A5866;--hazard:#F2B705;--brick:#A8452B;
+--cond:'Barlow Condensed',sans-serif;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--concrete);color:var(--steel);font:400 18px/1.55 var(--body)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px;font-weight:500;font-size:15px}
+.logo{font:700 26px var(--cond)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.btn{display:inline-block;font:600 17px var(--body);padding:14px 24px;border-radius:2px;text-decoration:none}
+.btn-main{background:var(--hazard);color:var(--steel)}.btn-alt{color:var(--steel);box-shadow:inset 0 0 0 2px var(--steel)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end;padding:64px 0 0}
+h1{margin:0;font:700 clamp(56px,7.4vw,108px)/.95 var(--cond);letter-spacing:-.01em;text-wrap:balance}
+.lead{font-size:20px;color:var(--mid);max-width:36ch;margin:24px 0 32px}.where{margin:0 0 16px;font-weight:600;font-size:16px;color:var(--mid)}
+.wall{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;align-self:end}
+.wall i{display:block;height:54px;background:var(--brick);grid-column:span 2;border-radius:2px}
+.wall i.h{grid-column:span 1}.wall i.gap{background:transparent;outline:2px dashed var(--mid);outline-offset:-2px}
+.wall i.lift{transform:translate(18px,-150px) rotate(-7deg);background:var(--hazard)}
+.ground{height:14px;background:var(--steel);margin-top:0}
+.svc{background:var(--steel);color:#fff;padding:96px 0 112px}
+h2{font:700 clamp(40px,4.6vw,60px)/1 var(--cond);margin:0 0 48px;max-width:18ch}
+.course{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.course li{background:var(--brick);padding:28px 24px;min-height:170px;border-radius:2px;display:flex;flex-direction:column;justify-content:flex-end}
+.course li:nth-child(n+3){transform:translateX(calc(50% + 4px))}
+.course li:nth-child(1),.course li:nth-child(2){grid-column:span 2}.course li:nth-child(3),.course li:nth-child(4){grid-column:span 2}
+.course h3{margin:0 0 4px;font:700 32px/1 var(--cond)}.course p{margin:0;color:#F6E6DF}
+@media (max-width:760px){.wrap{padding:0 20px}nav ul{display:none}.hero{grid-template-columns:1fr;padding-top:40px}.wall i{height:36px}.wall i.lift{transform:translate(10px,-90px) rotate(-7deg)}.course{grid-template-columns:1fr}.course li{grid-column:auto!important;transform:none!important;min-height:120px}.svc{padding:64px 0}}
+</style></head><body>
+<header class="wrap"><nav><span class="logo">Jenga Studios</span><ul><li>Services</li><li>Work</li><li>Pricing</li><li>FAQ</li><li>Contact</li></ul></nav></header>
+<section class="wrap hero"><div><p class="where">Brand and web studio in Nairobi</p><h1>Build a brand people trust. Build a business that lasts.</h1>
+<p class="lead">Jenga Studios helps Kenyan businesses build a brand people remember and a website that brings them customers.</p>
+<p style="margin:0 0 56px"><a class="btn btn-main" href="#">Start your project</a> <a class="btn btn-alt" href="#">See our work</a></p></div>
+<div class="wall" aria-hidden="true"><i class="lift"></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i class="gap"></i><i class="h"></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i class="h"></i></div></section>
+<div class="ground"></div>
+<section class="svc"><div class="wrap"><h2>Four building blocks for a business that gets chosen</h2>
+<ul class="course"><li><h3>Logo and brand identity</h3><p>People recognise you.</p></li><li><h3>Brand guidelines and packaging</h3><p>You look consistent everywhere.</p></li><li><h3>Websites and landing pages</h3><p>People can find you.</p></li><li><h3>Online shops</h3><p>You can sell around the clock.</p></li></ul></div></section>
+</body></html>

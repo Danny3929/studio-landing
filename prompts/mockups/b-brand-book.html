@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Look B: Brand book</title>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=Gloock&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFFFF;--mist:#EEF0F2;--graphite:#24262B;--grey:#5E636B;--blue:#2B3FD6;
+--k-brown:#5B3A29;--k-sky:#9CC7E0;--k-cream:#E9DFC8;--sans:'Schibsted Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--graphite);font:400 18px/1.5 var(--sans)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+nav{display:flex;justify-content:space-between;align-items:center;height:60px;font-size:15px}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.02em}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;color:var(--grey)}
+.btn{display:inline-block;font:500 16px var(--sans);padding:13px 22px;border-radius:999px;text-decoration:none}
+.btn-main{background:var(--blue);color:#fff}.btn-alt{color:var(--blue)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:72px 0 96px}
+h1{margin:0;font-weight:700;font-size:clamp(44px,5.4vw,76px);line-height:1;letter-spacing:-.035em;text-wrap:balance}
+.lead{font-size:20px;color:var(--grey);max-width:36ch;margin:24px 0 32px}
+.where{font-size:15px;color:var(--grey);margin:0 0 20px}
+.spread{background:var(--mist);border-radius:6px;padding:28px;display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:14px}
+.spread .cap{grid-column:1/-1;font-size:14px;color:var(--grey);display:flex;justify-content:space-between}
+.mark{background:var(--k-brown);color:var(--k-cream);border-radius:4px;display:grid;place-items:center;min-height:220px;font:400 44px/1 'Gloock',serif;letter-spacing:.01em}
+.sw{display:grid;gap:10px}
+.sw div{border-radius:4px;padding:10px 12px;font-size:13px;display:flex;align-items:flex-end;min-height:66px}
+.type{grid-column:1/-1;background:#fff;border-radius:4px;padding:16px 18px;display:flex;gap:24px;align-items:baseline}
+.type b{font:400 46px 'Gloock',serif}.type span{color:var(--grey);font-size:14px}
+.svc{background:var(--mist);padding:96px 0 112px}
+h2{font-weight:700;font-size:clamp(34px,3.6vw,48px);letter-spacing:-.03em;line-height:1.05;margin:0 0 48px;max-width:18ch}
+.bento{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.bento li{background:#fff;border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:6px}
+.bento h3{margin:0;font-size:22px;letter-spacing:-.015em}.bento p{margin:0;color:var(--grey)}
+.t1{grid-column:span 4}.t2{grid-column:span 2}.t3{grid-column:span 3}.t4{grid-column:span 3}
+.art{height:120px;margin-bottom:16px;border-radius:4px;display:flex;gap:10px;align-items:center}
+.t1 .art{background:var(--k-cream);justify-content:center;font:400 40px 'Gloock',serif;color:var(--k-brown)}
+.t2 .art span{flex:1;height:100%;border-radius:4px}
+.t3 .art{border:1px solid #D5D8DD;flex-direction:column;align-items:stretch;padding:12px;gap:8px}
+.t3 .art i{display:block;height:10px;border-radius:2px;background:#D5D8DD}.t3 .art i:first-child{width:40%;background:var(--graphite)}
+.t4 .art{gap:10px}.t4 .art span{flex:1;height:100%;border-radius:4px;background:var(--mist)}
+@media (max-width:760px){.wrap{padding:0 20px}nav ul{display:none}.hero{grid-template-columns:1fr;padding:40px 0 64px;gap:40px}.bento{grid-template-columns:1fr}.bento li{grid-column:auto}.svc{padding:64px 0}}
+</style></head><body>
+<header class="wrap"><nav><span class="logo">Jenga Studios</span><ul><li>Services</li><li>Work</li><li>Pricing</li><li>FAQ</li><li>Contact</li></ul></nav></header>
+<main class="wrap hero"><div><p class="where">Brand and web studio in Nairobi</p><h1>Build a brand people trust. Build a business that lasts.</h1>
+<p class="lead">Jenga Studios helps Kenyan businesses build a brand people remember and a website that brings them customers.</p>
+<a class="btn btn-main" href="#">Start your project</a> <a class="btn btn-alt" href="#">See our work</a></div>
+<figure class="spread" style="margin:0"><figcaption class="cap"><span>Kahawa Roasters, brand book</span><span>Page 3 of 24</span></figcaption>
+<div class="mark">Kahawa</div><div class="sw"><div style="background:var(--k-brown);color:#fff">Roast #5B3A29</div><div style="background:var(--k-sky)">Highland #9CC7E0</div><div style="background:var(--k-cream)">Husk #E9DFC8</div></div>
+<div class="type"><b>Aa</b><span>Headings in Gloock. Body in a plain sans. Logo never smaller than 24 px.</span></div></figure></main>
+<section class="svc"><div class="wrap"><h2>Four building blocks for a business that gets chosen</h2>
+<ul class="bento"><li class="t1"><div class="art">Kahawa</div><h3>Logo and brand identity</h3><p>People recognise you.</p></li>
+<li class="t2"><div class="art"><span style="background:var(--k-brown)"></span><span style="background:var(--k-sky)"></span><span style="background:var(--k-cream)"></span></div><h3>Brand guidelines and packaging</h3><p>You look consistent everywhere.</p></li>
+<li class="t3"><div class="art"><i></i><i></i><i style="width:70%"></i></div><h3>Websites and landing pages</h3><p>People can find you.</p></li>
+<li class="t4"><div class="art"><span></span><span></span><span></span></div><h3>Online shops</h3><p>You can sell around the clock.</p></li></ul></div></section>
+</body></html>
