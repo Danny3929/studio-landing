@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Look A: Signwriter</title>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#F4F4F1;--ink:#1F2024;--yellow:#FFCE1F;--cobalt:#1D3FBB;--red:#C8281E;--green:#13734B;
+--display:'Anybody',Impact,sans-serif;--body:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--ink);font:400 18px/1.55 var(--body)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font:800 26px var(--display);font-stretch:60%;letter-spacing:.01em}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
+.btn{display:inline-block;font:600 17px var(--body);padding:14px 24px;border-radius:4px;text-decoration:none}
+.btn-main{background:var(--cobalt);color:#fff}.btn-alt{color:var(--cobalt);box-shadow:inset 0 0 0 2px var(--cobalt)}
+.sign{background:var(--yellow);margin-top:8px;padding:56px 0 64px;border-top:10px solid var(--red);border-bottom:10px solid var(--red)}
+.sign h1{margin:0;font-family:var(--display);font-weight:850;font-stretch:58%;line-height:.92;font-size:clamp(64px,10.5vw,156px);color:var(--cobalt);letter-spacing:-.005em;text-wrap:balance}
+.sign h1 span{display:block;color:var(--ink)}
+.below{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end;padding:40px 0 96px}
+.below p{margin:0;max-width:34ch;font-size:21px}
+.where{font-weight:600;margin:0 0 12px!important;font-size:16px!important}
+.acts{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+h2{font:850 clamp(40px,5vw,64px)/.95 var(--display);font-stretch:62%;margin:0 0 40px;max-width:16ch}
+.boards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.boards li{padding:28px 24px 32px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;border-radius:4px}
+.boards h3{margin:0;font:800 34px/.98 var(--display);font-stretch:62%}
+.boards p{margin:0;font-size:17px}
+.b1{background:var(--red);color:#fff}.b2{background:var(--yellow)}.b3{background:var(--cobalt);color:#fff}.b4{background:var(--green);color:#fff}
+.svc{padding:96px 0 120px}
+@media (max-width:760px){.wrap{padding:0 20px}nav ul{display:none}.below{grid-template-columns:1fr;gap:24px;padding-bottom:64px}.acts{justify-content:flex-start}.boards{grid-template-columns:1fr 1fr}.boards li{min-height:200px}.boards h3{font-size:26px}.svc{padding:64px 0}}
+</style></head><body>
+<header class="wrap"><nav><span class="logo">JENGA STUDIOS</span><ul><li>Services</li><li>Work</li><li>Pricing</li><li>FAQ</li><li>Contact</li></ul></nav></header>
+<section class="sign"><div class="wrap"><h1>Build a brand people trust. <span>Build a business that lasts.</span></h1></div></section>
+<div class="wrap below"><div><p class="where">Brand and web studio in Nairobi</p><p>Jenga Studios helps Kenyan businesses build a brand people remember and a website that brings them customers.</p></div>
+<div class="acts"><a class="btn btn-main" href="#">Start your project</a><a class="btn btn-alt" href="#">See our work</a></div></div>
+<section class="svc"><div class="wrap"><h2>Four building blocks for a business that gets chosen</h2>
+<ul class="boards"><li class="b1"><h3>Logo and brand identity</h3><p>People recognise you.</p></li><li class="b2"><h3>Brand guidelines and packaging</h3><p>You look consistent everywhere.</p></li><li class="b3"><h3>Websites and landing pages</h3><p>People can find you.</p></li><li class="b4"><h3>Online shops</h3><p>You can sell around the clock.</p></li></ul></div></section>
+</body></html>

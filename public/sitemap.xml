@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- One page: sections are parts of it (#services, #work...), not separate pages. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://studio-landing-omega.vercel.app/</loc></url>
+</urlset>
