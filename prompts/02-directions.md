@@ -40,4 +40,6 @@ Idea: "jenga" means build. A brick wall in the hero with one brick lifted out, l
 - Risk: the brick idea is close to the old drawing, so it changes less.
 
 ## Answer
-(Dan's pick goes here, word for word, with the date.)
+22 Dec 2026, Dan, in the Moss chat: "B"
+
+No changes asked for, so look B is built as written above. Full brief: `03-final-brief.md`.
