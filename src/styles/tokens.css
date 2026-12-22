@@ -50,6 +50,28 @@
   /* layout */
   --content-width: 1120px;
   --nav-height: 68px;
+
+  /* Look B, "Brand book" (practice task, 22 Dec 2026): used by the Hero and Services only.
+     Decisions and contrast checks: prompts/03-final-brief.md. */
+  --book-paper: #ffffff; /* page */
+  --book-mist: #eef0f2; /* second surface: the brand-book page, the services band */
+  --book-raised: #ffffff; /* tiles sitting on mist */
+  --book-text: #24262b; /* graphite, 15.1:1 on paper */
+  --book-muted: #5e636b; /* grey, 6.1:1 on paper, 5.3:1 on mist */
+  --book-line: #d5d8dd; /* drawn lines inside the small pictures (decoration only) */
+  --book-action: #2b3fd6; /* the one colour for actions, 7.5:1 with white */
+  --book-action-hover: #2234b8;
+  --book-on-action: #ffffff;
+  /* Kahawa Roasters' own colours. They only appear inside the client's brand-book page and the
+     service pictures, never on our own interface, and stay the same in dark mode (it is their artwork). */
+  --kahawa-roast: #5b3a29;
+  --kahawa-highland: #9cc7e0;
+  --kahawa-husk: #e9dfc8;
+  --kahawa-ink: #24262b;
+  --font-book: 'Schibsted Grotesk', system-ui, sans-serif;
+  --font-client: 'Gloock', Georgia, serif; /* Kahawa's heading font, shown as their work */
+  --radius-book: 6px;
+  --radius-book-inner: 4px;
 }
 
 /* Dark theme. It only changes the role colours above, so no component needs its own dark rules.
@@ -66,4 +88,16 @@
   --color-field: #1d1917;
   --color-ink: var(--cream);
   color-scheme: dark;
+
+  /* Look B in dark mode. Measured: text 15.6:1 on the page, muted 7.6:1 on the page and 6.7:1 on mist,
+     action button text 7.3:1, the action colour itself 6.9:1 against the page. */
+  --book-paper: #141518;
+  --book-mist: #1f2125;
+  --book-raised: #141518;
+  --book-text: #ecedef;
+  --book-muted: #a3a8b0;
+  --book-line: #3a3e45;
+  --book-action: #8b97ff;
+  --book-action-hover: #a9b2ff;
+  --book-on-action: #0e0f12;
 }

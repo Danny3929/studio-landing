@@ -1,10 +1,10 @@
-// The four services Jenga Studios offers. Content lives here, not in the JSX, so the cards
+// The four services Jenga Studios offers. Content lives here, not in the JSX, so the tiles
 // can change without touching a component.
 //  - `benefit` says what the service does for the client.
-//  - `icon` names a drawing in components/ServiceIcon.jsx.
-//  - `tone` is the brick colour: terracotta, sand, green or charcoal (see styles/services.css).
+//  - `art` names the small picture of what the service delivers, in components/ServiceArt.jsx.
+// 2026-12-22 (look B): the "What we do" label above the heading was dropped (an ALL-CAPS label,
+// listed in Joy's guide as an AI default); the heading already says it. All other words unchanged.
 export const servicesIntro = {
-  eyebrow: 'What we do',
   heading: 'Four building blocks for a business that gets chosen',
 }
 
@@ -13,28 +13,24 @@ export const services = [
     id: 'brand-identity',
     title: 'Logo and brand identity',
     benefit: 'People recognise you.',
-    icon: 'badge',
-    tone: 'terracotta',
+    art: 'mark',
   },
   {
     id: 'guidelines-packaging',
     title: 'Brand guidelines and packaging',
     benefit: 'You look consistent everywhere.',
-    icon: 'box',
-    tone: 'sand',
+    art: 'palette',
   },
   {
     id: 'websites',
     title: 'Websites and landing pages',
     benefit: 'People can find you.',
-    icon: 'browser',
-    tone: 'green',
+    art: 'page',
   },
   {
     id: 'online-shops',
     title: 'Online shops',
     benefit: 'You can sell around the clock.',
-    icon: 'basket',
-    tone: 'charcoal',
+    art: 'shop',
   },
 ]
